@@ -3,6 +3,8 @@ Proyecto: Carga de 40 clientes en Oracle Database 19c:
 
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/b7c2bb72-ef3f-4e71-81ac-eca7270eff40" />
 
+<img width="940" height="388" alt="image" src="https://github.com/user-attachments/assets/2d2758d2-ff65-4603-82fa-f91754aaeb11" />
+  
 ```
 
 Procedimiento almacenado en PL/SQL para insertar 40 clientes de ejemplo
